@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CRUNCHY CLUCKS | The Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Be+Vietnam+Pro:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#f9f9f9",
+                        "inverse-primary": "#ffb4a3",
+                        "on-primary-fixed": "#3d0600",
+                        "outline-variant": "#e6bdb4",
+                        "secondary": "#6b5e24",
+                        "surface-dim": "#dadada",
+                        "outline": "#916f68",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#d7c681",
+                        "tertiary-container": "#707171",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-bright": "#f9f9f9",
+                        "secondary-container": "#f1e098",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f9f9f9",
+                        "primary-fixed": "#ffdad2",
+                        "on-surface": "#1b1b1b",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#52460e",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1b1b1b",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-fixed-dim": "#ffb4a3",
+                        "on-secondary-container": "#6f6228",
+                        "primary-container": "#d82d01",
+                        "on-primary-container": "#fff4f2",
+                        "surface-tint": "#b62400",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-surface-variant": "#5c4039",
+                        "inverse-surface": "#303030",
+                        "secondary-fixed": "#f4e29b",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container-low": "#f3f3f3",
+                        "primary": "#ac2100",
+                        "on-tertiary-container": "#f6f6f6",
+                        "surface-variant": "#e2e2e2",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#211b00",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed-variant": "#8b1900",
+                        "tertiary": "#575959",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "stack-lg": "48px",
+                        "stack-md": "24px",
+                        "section-padding": "80px",
+                        "stack-sm": "12px",
+                        "gutter": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Epilogue"],
+                        "label-md": ["Epilogue"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-md": ["Epilogue"],
+                        "headline-xl": ["Epilogue"],
+                        "label-xl": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-md": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                        "headline-xl": ["84px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                        "label-xl": ["18px", {"lineHeight": "1.0", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .brutal-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+        }
+        .brutal-shadow-hover:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px 0px rgba(0,0,0,1);
+        }
+        .brutal-shadow-active:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-background border-b-2 border-on-background shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-black text-primary italic">CRUNCHY CLUCKS</div>
+<nav class="hidden md:flex gap-stack-md items-center">
+<a class="font-headline-md text-headline-md font-bold uppercase text-on-background hover:text-primary transition-transform duration-200 hover:translate-y-[-2px] active:translate-y-[2px]" href="#">Home</a>
+<a class="font-headline-md text-headline-md font-bold uppercase text-primary border-b-4 border-primary transition-transform duration-200 hover:translate-y-[-2px] active:translate-y-[2px]" href="#">Menu</a>
+<a class="font-headline-md text-headline-md font-bold uppercase text-on-background hover:text-primary transition-transform duration-200 hover:translate-y-[-2px] active:translate-y-[2px]" href="#">Order Online</a>
+<a class="font-headline-md text-headline-md font-bold uppercase text-on-background hover:text-primary transition-transform duration-200 hover:translate-y-[-2px] active:translate-y-[2px]" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-stack-sm">
+<button class="bg-primary text-on-primary px-base py-2 font-label-xl uppercase border-2 border-on-background brutal-shadow brutal-shadow-hover brutal-shadow-active">Login</button>
+<div class="flex items-center gap-2 text-primary cursor-pointer hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-label-xl uppercase">Cart</span>
+</div>
+</div>
+</div>
+</header>
+<!-- SideNavBar (Sticky Order) -->
+<div class="fixed right-0 top-1/2 -translate-y-1/2 rotate-180 [writing-mode:vertical-lr] bg-primary text-on-primary border-l-4 border-t-4 border-b-4 border-on-background shadow-[-4px_4px_0px_0px_rgba(0,0,0,1)] flex items-center py-base px-stack-sm z-40 cursor-pointer active:scale-95 hover:bg-on-primary-fixed-variant transition-colors">
+<span class="material-symbols-outlined rotate-90" data-icon="restaurant_menu">restaurant_menu</span>
+<span class="font-label-xl text-label-xl uppercase">Order Now</span>
+</div>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="bg-secondary-container py-section-padding border-b-4 border-on-background">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<h1 class="font-headline-xl text-headline-xl uppercase text-on-background mb-stack-sm">The Menu</h1>
+<p class="font-body-lg text-body-lg max-w-2xl mx-auto text-on-secondary-container">Crispy, crunchy, and packed with flavor. Every piece is hand-breaded and fried to golden perfection.</p>
+</div>
+</section>
+<!-- Category Navigation (Quick Filter) -->
+<div class="sticky top-20 bg-background z-30 border-b-2 border-on-background py-4">
+<div class="max-w-container-max mx-auto px-gutter flex gap-stack-sm overflow-x-auto no-scrollbar">
+<button class="px-6 py-2 bg-on-background text-on-primary rounded-full font-label-md uppercase whitespace-nowrap">Buckets</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface rounded-full font-label-md uppercase whitespace-nowrap border-2 border-on-background">Sandwiches</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface rounded-full font-label-md uppercase whitespace-nowrap border-2 border-on-background">Sides</button>
+<button class="px-6 py-2 bg-surface-container-high text-on-surface rounded-full font-label-md uppercase whitespace-nowrap border-2 border-on-background">Drinks</button>
+</div>
+</div>
+<!-- Menu Grid -->
+<div class="max-w-container-max mx-auto px-gutter py-section-padding space-y-stack-lg">
+<!-- Buckets Category -->
+<div id="buckets">
+<div class="flex items-center gap-4 mb-stack-md">
+<h2 class="font-headline-md text-headline-md uppercase bg-primary text-on-primary px-4 py-2 border-2 border-on-background brutal-shadow">Buckets</h2>
+<div class="h-[2px] flex-grow bg-on-background"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-stack-md">
+<!-- Item 1 -->
+<div class="bg-white border-2 border-on-background brutal-shadow overflow-hidden group">
+<div class="h-64 relative overflow-hidden">
+<img alt="Family Bucket" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A large, overflowing red bucket filled with golden-brown fried chicken drumsticks and thighs, steam rising from the hot poultry. The lighting is high-contrast and dramatic, highlighting the jagged, crispy texture of the breading against a warm sun-yellow background. Professional food photography style with saturated reds and yellows to evoke appetite and heat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYgmKj7LZUTrZDxFxGqI5JcS3eeFba_k_HnmFbcHV9LjRf0F5j-1-32hGzXDDnw7BHMnSRhcQ8U_35gW10FmVgVuk75e_hjd638h-THG5HRxJa6tT9yqtRm9abRRfSH_5PffRnxPfyF72hgiZEu1n0TQagew8gMxN8DIKf9VLRLm_4GuX1Q3DSdFZwyFfoxyh8QiAGkmuwLvbrYFym_auD9nIbIyicS3quxFuTw-KvLf98-4t7kxvi8R_JtXZrM36ufs7vthcCjME"/>
+<div class="absolute top-4 left-4 bg-on-background text-white px-3 py-1 font-label-md uppercase rotate-[-2deg]">Best Seller</div>
+</div>
+<div class="p-stack-md space-y-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-2xl uppercase">Family Bucket</h3>
+<span class="font-headline-md text-primary">$24.99</span>
+</div>
+<p class="font-body-md text-on-surface-variant">12 pieces of our signature original recipe chicken, 2 large sides, and 4 biscuits.</p>
+<button class="w-full bg-primary-container text-on-primary-container py-4 font-label-xl uppercase border-2 border-on-background brutal-shadow brutal-shadow-hover brutal-shadow-active flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-white border-2 border-on-background brutal-shadow overflow-hidden group">
+<div class="h-64 relative overflow-hidden">
+<img alt="Wing Bucket" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A pile of spicy, orange-glazed chicken wings glistening under bright, overhead studio lighting. The wings are presented in a white ceramic bowl with visible black borders, creating a pop-art comic aesthetic. The surrounding environment is a clean, minimalist kitchen setting with vibrant red accents. High-saturation imagery emphasizing the crunchy texture and spicy glaze." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2qLsQhEiFPFcLXj_68WHz4N_-CFrV4hbUKh7FbdFHlu2i_1kRZs0hEEoZwBPKDswYQ-AeTBl7a2uML6KUjkta2fxXcgkzt7Ova5eG7sgs7oK002VAama-gqhZKue3rtetsDcADGlmH3efGMjc-P2nx6KvNEhB-LaI8QIakApD-M43ZWP80ZXG9DEQZLT7y2loUnjmSkRFLaHckYR1Zk8HRtCJSpwSVUqA8htHfnDz1loBghP_er6_f9rbC0p6zDHQgpj1Ux-8rnw"/>
+<div class="absolute top-4 left-4 bg-on-background text-white px-3 py-1 font-label-md uppercase rotate-[3deg]">Spicy</div>
+</div>
+<div class="p-stack-md space-y-stack-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-2xl uppercase">Party Wings</h3>
+<span class="font-headline-md text-primary">$18.99</span>
+</div>
+<p class="font-body-md text-on-surface-variant">24 crispy wings tossed in your choice of spicy buffalo or sweet honey garlic sauce.</p>
+<button class="w-full bg-primary-container text-on-primary-container py-4 font-label-xl uppercase border-2 border-on-background brutal-shadow brutal-shadow-hover brutal-shadow-active flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Sandwiches Category -->
+<div id="sandwiches">
+<div class="flex items-center gap-4 mb-stack-md">
+<h2 class="font-headline-md text-headline-md uppercase bg-secondary-container text-on-secondary-container px-4 py-2 border-2 border-on-background brutal-shadow">Sandwiches</h2>
+<div class="h-[2px] flex-grow bg-on-background"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- Item 3 -->
+<div class="flex flex-col md:flex-row bg-white border-2 border-on-background brutal-shadow overflow-hidden group">
+<div class="md:w-2/5 h-64 md:h-full overflow-hidden border-b-2 md:border-b-0 md:border-r-2 border-on-background">
+<img alt="Crunchy Sando" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A massive, layered fried chicken sandwich featuring a thick, jaggedly breaded chicken breast, dripping with white garlic mayo and bright green pickles. The bun is toasted to a golden brown. Shot from a low angle to emphasize scale and power, set against a vibrant red backdrop. High-contrast lighting captures the intense texture of the crust and freshness of the toppings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4KBW88YHE0jYB5O3iU32pv-b76StaRZApwg7ujw3ZxloD15VjSxdrJmuEtESq64NdptxHjKOEa3JG_z2eZLJSEYoClIGlEbx7oUyllcuPBDOZeXzcBhGJxyOYbrmtKptVMz-Pl-d0uIIBt1zcPfq32dVNYrK7Pvh0vTNHunvE54Aip6vvsSY0bVtYk53wDIvcCp6WFtZCN9H_dj-C5G78ORcfzZHO-GjApr-qSP3l8IZnW_bQoUBQ7ca-uRQdkGZowApIvLajEv0"/>
+</div>
+<div class="p-stack-md flex-grow flex flex-col justify-between">
+<div class="space-y-stack-sm">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-md text-2xl uppercase">Crunchy Sando</h3>
+<span class="font-headline-md text-primary">$8.99</span>
+</div>
+<p class="font-body-md text-on-surface-variant">Signature fried chicken breast, spicy mayo, house-made pickles on a toasted brioche bun.</p>
+<div class="flex gap-2">
+<span class="bg-on-background text-white text-[10px] px-2 py-1 rounded-full font-label-md uppercase">Extra Spicy Available</span>
+</div>
+</div>
+<button class="mt-stack-md w-full bg-primary-container text-on-primary-container py-4 font-label-xl uppercase border-2 border-on-background brutal-shadow brutal-shadow-hover brutal-shadow-active flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+                                Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Grid for Sides & Drinks -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-stack-md" id="sides-drinks">
+<!-- Large Sides Card -->
+<div class="lg:col-span-2 bg-secondary text-on-secondary p-stack-md border-2 border-on-background brutal-shadow flex flex-col justify-between min-h-[400px]">
+<div>
+<h2 class="font-headline-md text-headline-md uppercase mb-4">Legendary Sides</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-background/10 p-4 border border-on-secondary/30 flex justify-between items-center">
+<div>
+<p class="font-label-xl uppercase">Cajun Fries</p>
+<p class="text-sm opacity-80 italic">Double-fried perfection</p>
+</div>
+<div class="text-right">
+<p class="font-headline-md text-xl">$3.99</p>
+<button class="text-xs uppercase underline hover:no-underline">Add</button>
+</div>
+</div>
+<div class="bg-background/10 p-4 border border-on-secondary/30 flex justify-between items-center">
+<div>
+<p class="font-label-xl uppercase">Coleslaw</p>
+<p class="text-sm opacity-80 italic">Cool &amp; Creamy</p>
+</div>
+<div class="text-right">
+<p class="font-headline-md text-xl">$2.99</p>
+<button class="text-xs uppercase underline hover:no-underline">Add</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-center">
+<img alt="Sides" class="w-48 h-48 object-cover border-4 border-on-background brutal-shadow rotate-3" data-alt="A close-up shot of golden, crinkle-cut French fries seasoned with dark red cajun spices, presented in a paper sleeve. The background is a stark black, making the bright yellow of the fries and the deep red of the spices pop dramatically. Studio lighting creates hard edges and deep shadows, emphasizing the crunchy, salted surface of the fries." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsM817O6KQWt8HKTidJElZbFtsx2XlEUhx2dTBbPE_IHdaCNWkz3Lnozv367_QtdhqqD2RSeaoDce3K9wxMyAfxQsgE4pCvEUdzjF_-mRNdHkIYBjDJFPYZJeP-nb_9tTjEn2ziRgMS3yv5HaOlOwvgW-y3tGD3YKEdmsfZ8FHP-kjL9ECfiUchM2yDoDFXql6NDDBABhKz9ag850_T2F-DLREJc9yR5ScVdQGnAbFaXCkb6XDQ-B4ujoAF3DyWv_fFSl5MLPB_us"/>
+</div>
+</div>
+<!-- Drinks Card -->
+<div class="bg-on-background text-primary p-stack-md border-2 border-on-background brutal-shadow flex flex-col gap-stack-sm">
+<h2 class="font-headline-md text-headline-md uppercase text-center border-b-2 border-primary pb-2">Refreshments</h2>
+<div class="space-y-4 py-4">
+<div class="flex justify-between items-center">
+<span class="font-label-xl uppercase">House Lemonade</span>
+<span class="font-body-md font-bold">$2.50</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-xl uppercase">Sweet Tea</span>
+<span class="font-body-md font-bold">$2.50</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label-xl uppercase">Soda Fountain</span>
+<span class="font-body-md font-bold">$2.00</span>
+</div>
+</div>
+<img alt="Drink" class="w-full h-40 object-cover border-2 border-primary brutal-shadow grayscale hover:grayscale-0 transition-all duration-300" data-alt="A tall glass of ice-cold lemonade with condensation beading on the outside, a bright yellow lemon slice garnish on the rim. The lighting is crisp and bright, reflecting off the ice cubes and glass surfaces. The style is modern high-contrast, with the lemon's vibrant yellow acting as the primary color focus against a dark, dramatic background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAU1dwkgG4JDhBAeYIAmg2xl6BxqS9nPpKHz4DSLCSwLERlsRTMAot3qsoNkyyvmQXUgPIbi6B1joD9UGyyjYN2aq0R_VE3khwN_Fe3EJZ9w1ky7bMnpNtvbeHyZuvnRu5aPALgjuTl8W8tY4nuEgvw27WmlESRjl9-bqLwCEFtAc3pCb2ivCq_gyKQAj9o4DnlgkvSYsSfab_iWbtiUH6ueOQIm7E_xXgGPkSX66DTFLyejrHCNnkMMVGQycJ1FsnOvzT52FEbr6M"/>
+<button class="w-full bg-primary text-on-primary py-4 font-label-xl uppercase border-2 border-on-background brutal-shadow-hover transition-all">Select Drink</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-on-background border-t-4 border-on-background relative w-full">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg px-gutter py-section-padding max-w-container-max mx-auto">
+<div class="space-y-stack-sm">
+<div class="text-headline-md font-headline-md text-primary">CRUNCHY CLUCKS</div>
+<p class="text-surface-bright opacity-80 font-body-md">Bringing the crunch to the community since 2024. Hand-breaded, heart-crafted.</p>
+</div>
+<div class="grid grid-cols-2 gap-stack-sm">
+<div class="flex flex-col gap-2">
+<a class="text-surface-bright opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-md" href="#">Home</a>
+<a class="text-primary underline font-body-md" href="#">Menu</a>
+<a class="text-surface-bright opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-md" href="#">Order Online</a>
+</div>
+<div class="flex flex-col gap-2">
+<a class="text-surface-bright opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-md" href="#">Facebook</a>
+<a class="text-surface-bright opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-md" href="#">Instagram</a>
+<a class="text-surface-bright opacity-80 hover:opacity-100 hover:text-primary transition-opacity font-body-md" href="#">Privacy Policy</a>
+</div>
+</div>
+<div class="space-y-stack-sm">
+<p class="text-surface-bright font-label-xl uppercase">Hours</p>
+<p class="text-surface-bright opacity-80 font-body-md">Mon-Sun: 11am - 10pm</p>
+<p class="text-surface-bright font-label-xl uppercase mt-4">Location</p>
+<p class="text-surface-bright opacity-80 font-body-md">123 Chicken Lane, Fryer City</p>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter py-base border-t border-surface-bright/20">
+<p class="text-surface-bright opacity-50 text-xs text-center">© 2024 CRUNCHY CLUCKS. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</body></html>

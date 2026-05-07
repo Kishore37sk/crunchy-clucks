@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f9f9f9",
+                    "inverse-primary": "#ffb4a3",
+                    "on-primary-fixed": "#3d0600",
+                    "outline-variant": "#e6bdb4",
+                    "secondary": "#6b5e24",
+                    "surface-dim": "#dadada",
+                    "outline": "#916f68",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#d7c681",
+                    "tertiary-container": "#707171",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-bright": "#f9f9f9",
+                    "secondary-container": "#f1e098",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "primary-fixed": "#ffdad2",
+                    "on-surface": "#1b1b1b",
+                    "error": "#ba1a1a",
+                    "on-secondary-fixed-variant": "#52460e",
+                    "on-tertiary": "#ffffff",
+                    "on-background": "#1b1b1b",
+                    "inverse-on-surface": "#f1f1f1",
+                    "primary-fixed-dim": "#ffb4a3",
+                    "on-secondary-container": "#6f6228",
+                    "primary-container": "#d82d01",
+                    "on-primary-container": "#fff4f2",
+                    "surface-tint": "#b62400",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-surface-variant": "#5c4039",
+                    "inverse-surface": "#303030",
+                    "secondary-fixed": "#f4e29b",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-container-low": "#f3f3f3",
+                    "primary": "#ac2100",
+                    "on-tertiary-container": "#f6f6f6",
+                    "surface-variant": "#e2e2e2",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#211b00",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "on-primary-fixed-variant": "#8b1900",
+                    "tertiary": "#575959",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "stack-lg": "48px",
+                    "stack-md": "24px",
+                    "section-padding": "80px",
+                    "stack-sm": "12px",
+                    "gutter": "24px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Epilogue"],
+                    "label-md": ["Epilogue"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-md": ["Epilogue"],
+                    "headline-xl": ["Epilogue"],
+                    "label-xl": ["Epilogue"]
+            },
+            "fontSize": {
+                    "headline-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "headline-xl": ["84px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "900"}],
+                    "label-xl": ["18px", {"lineHeight": "1.0", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .brutalist-shadow {
+            box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+        }
+        .brutalist-shadow-hover:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+        }
+        .brutalist-shadow-hover:active {
+            transform: translate(2px, 2px);
+            box-shadow: 0px 0px 0px 0px rgba(0,0,0,1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background dark:bg-inverse-surface border-b-2 border-on-background dark:border-surface-variant shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<div class="flex justify-between items-center h-20 px-gutter max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-black text-primary italic dark:text-primary-fixed">
+                CRUNCHY CLUCKS
+            </div>
+<div class="hidden md:flex gap-stack-md">
+<a class="font-headline-md text-headline-md font-bold uppercase text-primary dark:text-primary-fixed border-b-4 border-primary hover:translate-y-[-2px] transition-transform duration-200 active:translate-y-[2px]" href="#">Home</a>
+<a class="font-headline-md text-headline-md font-bold uppercase text-on-background dark:text-on-surface hover:text-primary hover:translate-y-[-2px] transition-transform duration-200 active:translate-y-[2px]" href="#">Menu</a>
+<a class="font-headline-md text-headline-md font-bold uppercase text-on-background dark:text-on-surface hover:text-primary hover:translate-y-[-2px] transition-transform duration-200 active:translate-y-[2px]" href="#">Order Online</a>
+<a class="font-headline-md text-headline-md font-bold uppercase text-on-background dark:text-on-surface hover:text-primary hover:translate-y-[-2px] transition-transform duration-200 active:translate-y-[2px]" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-stack-sm">
+<button class="hidden md:block font-label-xl text-label-xl uppercase px-stack-md py-base border-2 border-on-background brutalist-shadow hover:translate-y-[-2px] transition-all">Login</button>
+<div class="flex items-center gap-base cursor-pointer hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-label-xl text-label-xl uppercase">Cart</span>
+</div>
+</div>
+</div>
+</nav>
+<!-- SideNavBar (Sticky Order) -->
+<div class="fixed right-0 top-1/2 -translate-y-1/2 rotate-180 [writing-mode:vertical-lr] bg-primary dark:bg-primary-container text-on-primary font-label-xl text-label-xl uppercase border-l-4 border-t-4 border-b-4 border-on-background shadow-[-4px_4px_0px_0px_rgba(0,0,0,1)] flex items-center py-base px-stack-sm z-40 cursor-pointer active:scale-95 hover:bg-on-primary-fixed-variant transition-colors">
+        Order Now
+        <span class="material-symbols-outlined mt-base" data-icon="restaurant_menu">restaurant_menu</span>
+</div>
+<!-- Hero Section -->
+<section class="pt-20 bg-secondary-fixed min-h-screen flex items-center overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter w-full grid grid-cols-1 md:grid-cols-12 gap-stack-lg items-center">
+<div class="md:col-span-7 z-10 py-section-padding">
+<h1 class="font-headline-xl text-headline-xl text-on-background mb-stack-md uppercase">
+                    GET IT WHILE<br/><span class="text-primary italic">IT'S HOT</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-background max-w-lg mb-stack-lg">
+                    The crunchiest, juiciest, most unapologetic fried chicken in town. Double-breaded for maximum satisfaction and delivered fresh to your door.
+                </p>
+<button class="bg-primary-container text-on-primary-container font-headline-md text-headline-md px-stack-lg py-stack-md border-4 border-on-background brutalist-shadow brutalist-shadow-hover transition-all uppercase">
+                    Order Online
+                </button>
+</div>
+<div class="md:col-span-5 relative">
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-primary opacity-10 rounded-full blur-3xl"></div>
+<div class="relative border-4 border-on-background brutalist-shadow rotate-3 bg-white p-4">
+<img alt="Crispy Fried Chicken" class="w-full h-auto object-cover grayscale-0" data-alt="A macro photograph of golden-brown, crispy fried chicken drumsticks piled high in a classic red and white striped bucket. The lighting is high-contrast and dramatic, highlighting the jagged, crunchy texture of the breading. Set against a clean, warm pale-yellow background that echoes the brand's primary color palette. The image feels energetic, appetite-inducing, and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8ww1Q1f4HMNbgZSpj4S3lQWvLEIUwRS-KFu8ygVMa8KT7N5jUKxoWEzJpZxDxycQEpdQJKReBPg7kVuIHBDO5Z7N1p9wJAfhBcIegNpwlUEgYjQAtxXRQ5Xa1gw-Gi7OOl3SOFrRIxCxSpwiOJFiSutiZzQ8AV0JVcnZYAZtACUw6dzqKx2SqnxmPvjlCfeLi_9kjye4A5c_C2qST4oYZvtMo7kzegzrNqRPVFw4btI9Pcatkwuz-BCo2JvnvspEkcTiEK_klb1M"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-on-background text-white p-stack-sm border-2 border-white brutalist-shadow -rotate-6">
+<p class="font-label-xl text-label-xl uppercase">Ultra Crunch Guaranteed</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Delivery Banner -->
+<div class="bg-primary py-stack-md border-y-4 border-on-background overflow-hidden whitespace-nowrap">
+<div class="flex animate-none gap-stack-lg items-center justify-center">
+<span class="font-headline-md text-headline-md text-on-primary uppercase flex items-center gap-stack-sm">
+<span class="material-symbols-outlined" data-icon="delivery_dining">delivery_dining</span>
+                Open for Delivery &amp; Pick Up
+            </span>
+<span class="font-headline-md text-headline-md text-on-primary uppercase">•</span>
+<span class="font-headline-md text-headline-md text-on-primary uppercase flex items-center gap-stack-sm">
+<span class="material-symbols-outlined" data-icon="local_mall">local_mall</span>
+                Fresh &amp; Hot Daily
+            </span>
+<span class="font-headline-md text-headline-md text-on-primary uppercase">•</span>
+<span class="font-headline-md text-headline-md text-on-primary uppercase">CRUNCHY CLUCKS</span>
+</div>
+</div>
+<!-- Our Story Section -->
+<section class="py-section-padding bg-background">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div class="relative border-4 border-on-background brutalist-shadow">
+<img alt="Our kitchen" class="w-full h-[500px] object-cover" data-alt="A bustling commercial kitchen environment with professional chefs in white coats preparing fresh ingredients. The scene is shot with high-key lighting, emphasizing cleanliness and high-energy productivity. Subtle hints of deep red kitchen accents and polished stainless steel create a high-contrast, modern brutalist aesthetic. The atmosphere is vibrant and focused on culinary craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfsCQ9sefEcGUZdbpLuS4rZenFJrjdWeQhXsM86RD8FVMcWnlRbgPdnB-JQjErbvQdwPNTDD75qfZaqYJ7H6AOj89vdrq59n6SAWEy3EPgPx9dx1m624jzz9oZnQbn_RZtL_wJu8IjlRbOzc4XWFknhaWVXgEpLurFVMLxI5m4Sy7CkT2FRwvPsqPfAS2O7-hijfgqOyn-EhgQ3KUksySRzBDjDplmTqDH5wrEv8dRpka6IcYb5MW2IOQcJreA20WS8wGtKNFeDzM"/>
+</div>
+<div class="flex flex-col gap-stack-md">
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-background">
+                        OUR <span class="text-primary">STORY</span>
+</h2>
+<div class="w-24 h-4 bg-primary border-2 border-on-background"></div>
+<p class="font-body-lg text-body-lg text-on-background">
+                        Born from a obsession with the perfect "crunch," Crunchy Clucks isn't just another chicken joint. We spent two years perfecting a secret spice blend and a triple-dip technique that ensures every bite is as loud as it is flavorful.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant italic border-l-4 border-primary pl-gutter">
+                        "We believe comfort food should be high-octane. No compromises on heat, no compromises on crisp."
+                    </p>
+<button class="self-start font-label-xl text-label-xl uppercase px-stack-lg py-stack-md border-4 border-on-background brutalist-shadow-hover brutalist-shadow transition-all hover:bg-on-background hover:text-white mt-stack-sm">
+                        Learn More
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Favorite Flavors (Bento Grid) -->
+<section class="py-section-padding bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<h2 class="font-headline-lg text-headline-lg uppercase text-center mb-stack-lg text-on-background">
+                FAVORITE <span class="text-primary">FLAVORS</span>
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Item 1 -->
+<div class="md:col-span-8 group border-4 border-on-background bg-white brutalist-shadow overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+<img alt="Spicy Cluck" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A close-up shot of a massive spicy chicken sandwich with a deep red glazed fried chicken breast, melted cheese, and crisp pickles between toasted buns. The lighting is warm and glowing, highlighting the glistening sauce and texture. The overall style is high-contrast and bold, consistent with a premium fast-casual food brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUzb-6xn4pxjiwBtmUtqmhIEc5HdpKvAnXkU_xKbCwMDmbBtya7k0vkTRfgF_4Yf_dMdcR6cNB8Bpi2CnuIvvfatBZnnbTN0Y_JXQM1fhGxwXXY7LRQ9cLUCh9vd2NhPv7XNIlPo2512gECRwKh-uG-oQQNVMEefsLdB2Qw_keLkNrGnAlLBTv6AyeNkuvMOzrp48e5atli-BnFN5RVpE1I6Y8VDothr37Q9s1BAHuigBQryTiM8K2pXLjHYQOnyjFQpTpn2zp-2g"/>
+</div>
+<div class="md:w-1/2 p-stack-md flex flex-col justify-center">
+<div class="flex justify-between items-start mb-base">
+<h3 class="font-headline-md text-headline-md uppercase">The Nashville Heat</h3>
+<span class="bg-on-background text-white px-base py-1 font-label-md rounded-full">SPICY</span>
+</div>
+<p class="font-body-md text-body-md mb-stack-md text-on-surface-variant">Triple-dipped in our signature cayenne oil and dusted with ghost pepper. Not for the faint of heart.</p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-headline-md text-headline-md text-primary">$14.99</span>
+<button class="bg-primary text-white p-base border-2 border-on-background brutalist-shadow active:translate-y-1 active:shadow-none">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Small Item 1 -->
+<div class="md:col-span-4 group border-4 border-on-background bg-white brutalist-shadow overflow-hidden">
+<div class="h-48 overflow-hidden relative">
+<img alt="Wings" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A professional food photograph of six perfectly breaded chicken wings served on a clean white platter. The lighting is bright and airy, emphasizing the golden-yellow breading and crispy edges. The background is a minimalist light surface with subtle shadows, keeping the focus entirely on the product's quality and texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLZJU_fqDbIBK8W3P3Asl9TGGzzzpV8GHvp5G5jIX-Yx6Aj1zP7bYwMG0QXkXbQ7oproxgqopKR9Ge2ed9KxNFpbTB2CPDTMszuab61CHaC57dw0cwtU8Yhf91QgO82pIPZdW4SDd_NoECiMXOfU0e5EZ83QIdTOclkU1BTSOdENjhouQ8gYcJW4eMUqvT7SNL_ebiB5e_24Ugyr4IdL94UfQ1l1Y8xNOyl4z7WB7q5SBw2V9Sy7x0dEVNuJVxEVYA1hwmgtuGJhM"/>
+<div class="absolute top-2 right-2 bg-on-background text-white px-base py-1 font-label-md rounded-full">BEST SELLER</div>
+</div>
+<div class="p-stack-sm">
+<h3 class="font-headline-md text-headline-md uppercase text-label-xl">Original Wings</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-sm">The 12-spice blend that started it all.</p>
+<div class="flex justify-between items-center">
+<span class="font-headline-md text-headline-md text-primary">$12.50</span>
+<button class="bg-primary text-white p-base border-2 border-on-background brutalist-shadow active:translate-y-1">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Small Item 2 -->
+<div class="md:col-span-4 group border-4 border-on-background bg-white brutalist-shadow overflow-hidden">
+<div class="h-48 overflow-hidden">
+<img alt="Tenders" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="High-quality image of golden-brown chicken tenders arranged artistically with a side of creamy dipping sauce. The lighting is crisp and bright, highlighting the flaky crust of the chicken. The color palette features whites, blacks, and vibrant red accents in the dipping bowl, maintaining a modern and appetizing visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4EGtlN4Y_Nt7oDkWXErVzggQq8Ie8I6SClLA_nW5jNRZtFDAY0V9_BB8U5c-7wbJzuBOlc7PHN83B1_Dg61FvZpJn41zjk5SXfj2PdWCqISKQ5O5g-Eh8WZ9s7DIvhWKBNcXIS56Mz3vJxi7p6TJK5IcllNnw83J3nR9My72UgJEF2D94-40oKpSdY9hZxfwvpeaMGVa0GcYlMwUHHXl55x4kGI3qqv21pJvbOyB9p7EfzFLTRYtW-gQW_0WZsJ50lO9jqR13epU"/>
+</div>
+<div class="p-stack-sm">
+<h3 class="font-headline-md text-headline-md uppercase text-label-xl">Hand-Cut Tenders</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-sm">Jumbo strips, brined for 24 hours.</p>
+<div class="flex justify-between items-center">
+<span class="font-headline-md text-headline-md text-primary">$11.99</span>
+<button class="bg-primary text-white p-base border-2 border-on-background brutalist-shadow active:translate-y-1">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Large Item 2 -->
+<div class="md:col-span-8 group border-4 border-on-background bg-secondary-container brutalist-shadow overflow-hidden flex flex-col md:flex-row-reverse">
+<div class="md:w-1/2 h-64 md:h-auto overflow-hidden">
+<img alt="Loaded Fries" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A decadent dish of loaded fries topped with chopped fried chicken, melted cheese sauce, jalapeños, and a drizzle of spicy mayo. The shot is high-energy and colorful, set against a dark background that makes the vibrant yellow cheese and red chicken pop. The lighting is commercial-grade, emphasizing moisture and heat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgUtxN3vopZut6jvqq_KOIn7YdugDU85FfnK5WQnZFBifXzwb62jfxDEVpqeMKNae6tmJOMi6iFMHLk-zx1lWiogyuQo2IxpAepsdOWB902Vkg_8MmoIG7K6NZ5UMA1woyXBORgUPH1I5X0krBAdA1AlrplTbV7nyRfSSaKq_nTAjtjzf3XuWqys7EjNdGuRZCDU3YNILTT0se2vZpNHdL91azR4h6huFXLEyaL7D5BBsU2fuRiPO-APa_hYWhpUOkGKgHmBYxTLY"/>
+</div>
+<div class="md:w-1/2 p-stack-md flex flex-col justify-center">
+<h3 class="font-headline-md text-headline-md uppercase">Cluckin' Loaded Fries</h3>
+<p class="font-body-md text-body-md mb-stack-md text-on-secondary-container">Fries smothered in liquid gold cheese, chopped chicken, and our 'Cluck Sauce'.</p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-headline-md text-headline-md text-primary">$9.50</span>
+<button class="bg-on-background text-white p-base border-2 border-white brutalist-shadow active:translate-y-1">
+<span class="material-symbols-outlined" data-icon="add_shopping_cart">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-stack-lg text-center">
+<button class="bg-on-background text-white font-headline-md text-headline-md px-stack-lg py-stack-md border-4 border-primary brutalist-shadow brutalist-shadow-hover uppercase">
+                    View Full Menu
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-on-background dark:bg-surface-container-lowest border-t-4 border-on-background relative w-full">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-lg px-gutter py-section-padding max-w-container-max mx-auto">
+<div class="flex flex-col gap-stack-sm">
+<div class="text-headline-md font-headline-md text-primary uppercase italic">CRUNCHY CLUCKS</div>
+<p class="text-surface-bright dark:text-on-background opacity-80 font-body-md">
+                    The loudest chicken in town. Fresh ingredients, bold flavors, and no apologies.
+                </p>
+<div class="flex gap-stack-sm mt-base">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="instagram">retweet</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-stack-md">
+<div class="flex flex-col gap-base">
+<h4 class="font-label-xl text-label-xl text-primary uppercase mb-base">Quick Links</h4>
+<a class="text-surface-bright dark:text-on-background opacity-80 font-body-md hover:opacity-100 hover:text-primary transition-opacity" href="#">Hours</a>
+<a class="text-surface-bright dark:text-on-background opacity-80 font-body-md hover:opacity-100 hover:text-primary transition-opacity" href="#">Location</a>
+<a class="text-surface-bright dark:text-on-background opacity-80 font-body-md hover:opacity-100 hover:text-primary transition-opacity text-primary underline" href="#">Order Online</a>
+</div>
+<div class="flex flex-col gap-base">
+<h4 class="font-label-xl text-label-xl text-primary uppercase mb-base">Legal</h4>
+<a class="text-surface-bright dark:text-on-background opacity-80 font-body-md hover:opacity-100 hover:text-primary transition-opacity" href="#">Privacy Policy</a>
+<a class="text-surface-bright dark:text-on-background opacity-80 font-body-md hover:opacity-100 hover:text-primary transition-opacity" href="#">Terms of Service</a>
+</div>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<h4 class="font-label-xl text-label-xl text-primary uppercase mb-base">Contact Us</h4>
+<div class="flex items-center gap-base text-surface-bright opacity-80">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<span class="font-body-md">123 Fried Blvd, Crisp City, CC 45678</span>
+</div>
+<div class="flex items-center gap-base text-surface-bright opacity-80">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+<span class="font-body-md">(555) 123-4567</span>
+</div>
+<div class="mt-stack-md p-base border-2 border-primary border-dashed">
+<p class="font-label-md text-primary">MON-SUN: 10AM - 11PM</p>
+</div>
+</div>
+</div>
+<div class="border-t-2 border-on-background border-opacity-20 py-stack-md text-center">
+<p class="text-surface-bright dark:text-on-background opacity-50 font-body-md">
+                © 2024 CRUNCHY CLUCKS. ALL RIGHTS RESERVED.
+            </p>
+</div>
+</footer>
+</body></html>
